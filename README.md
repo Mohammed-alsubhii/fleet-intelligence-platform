@@ -34,14 +34,3 @@ Weather API ────────┘                         │             
 🔗 Repository
 
 https://github.com/Mohammed-alsubhii/fleet-intelligence-platform
-
-
-
-
-
-
-
-
-
-
-
