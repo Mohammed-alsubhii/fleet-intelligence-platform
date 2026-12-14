@@ -35,8 +35,6 @@ Weather API ────────┘                         │             
 
 https://github.com/Mohammed-alsubhii/fleet-intelligence-platform
 
-
-```markdown
 ## 📸 Screenshots
 
 ![Airflow DAG](screenshots/airflow_dag.png)
