@@ -36,9 +36,5 @@ Weather API ────────┘                         │             
 https://github.com/Mohammed-alsubhii/fleet-intelligence-platform
 
 ## 📸 Screenshots
+<img width="1620" height="1046" alt="dbt_logs" src="https://github.com/user-attachments/assets/d6c667da-607d-4e04-9841-e6c6bd788e65" />
 
-![Airflow DAG](screenshots/airflow_dag.png)
-
-![Power BI Dashboard](screenshots/powerbi_dashboard.png)
-
-![dbt Logs](screenshots/dbt_logs.png)
