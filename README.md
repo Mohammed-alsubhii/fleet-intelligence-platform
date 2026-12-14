@@ -30,7 +30,10 @@ End-to-End Data Engineering & Analytics Platform that consolidates scattered fle
 https://github.com/Mohammed-alsubhii/fleet-intelligence-platform
 
 ## 📸 Screenshots
+![Airflow DAG]
 <img width="1919" height="861" alt="airflow_dag" src="https://github.com/user-attachments/assets/90acb9ca-f966-4946-a988-a914e8903317" />
+![dbt Logs]
 <img width="1620" height="1046" alt="dbt_logs" src="https://github.com/user-attachments/assets/37ac6d1f-d86b-4c0e-9830-5acaa95fef3e" />
+![Power BI Dashboard]
 <img width="1162" height="660" alt="powerbi_dashboard" src="https://github.com/user-attachments/assets/585348cd-abb9-4586-b919-ca6428a6cb5e" />
 
