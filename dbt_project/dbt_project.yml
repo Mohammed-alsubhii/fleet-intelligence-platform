@@ -1,0 +1,18 @@
+name: 'fleet_intelligence'
+version: '1.0.0'
+config-version: 2
+
+profile: 'fleet_profile'
+
+model-paths: ["models"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  fleet_intelligence:
+    silver:
+      +schema: silver
+      +materialized: table   
+    gold:
+      +schema: gold
+      +materialized: table

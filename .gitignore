@@ -1,0 +1,13 @@
+# Airflow & dbt temporary files
+logs/
+target/
+dbt_packages/
+__pycache__/
+
+# Data files (too large)
+data/
+
+# System files
+.env
+.DS_Store
+*.log

@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_fuel
+    columns:
+      - name: vehicle_id
+        tests:
+          - not_null
+      - name: liters_consumed
+        tests:
+          - not_null
+         
+  - name: fact_fuel_usage
+    columns:
+      - name: vehicle_key
+        tests:
+          - not_null
+      - name: cost_sar
+        tests:
+          - not_null
