@@ -34,3 +34,9 @@ Weather API ────────┘                         │             
 🔗 Repository
 
 https://github.com/Mohammed-alsubhii/fleet-intelligence-platform
+
+
+```markdown
+## 📸 Screenshots
+![Airflow DAG](screenshots/airflow_dag.png)
+![Power BI Dashboard](screenshots/powerbi_dashboard.png)
