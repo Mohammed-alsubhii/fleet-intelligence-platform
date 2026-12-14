@@ -37,6 +37,4 @@ https://github.com/Mohammed-alsubhii/fleet-intelligence-platform
 
 ## 📸 Screenshots
 
-![Airflow DAG](screenshots/airflow_dag.png)
-![Power BI](screenshots/powerbi_dashboard.png)
-![dbt Logs](screenshots/dbt_logs.png)
+<img width="1919" height="861" alt="airflow_dag" src="https://github.com/user-attachments/assets/cbb5e052-0258-4e24-bb8c-5aeb76b1d246" />
